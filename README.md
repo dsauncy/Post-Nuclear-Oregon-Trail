@@ -14,7 +14,7 @@ The radiation is always behind you. It doesn't stop.
 
 ## Features
 
-- Mechanically similar to the classic Oregon Trail game, using the same locations and distances as themes as the original
+- Mechanically similar to the classic Oregon Trail game, using the same locations and distances and themes as the original
 - Dynamic weather
 - River crossings with multiple options for traversal (ford, caulk the wagon, find a bridge, hire a ferry, etc.)
 - Hunting for food (extremely simplified; somewhat limited by the scope of the Python script)
